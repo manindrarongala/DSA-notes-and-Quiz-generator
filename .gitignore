@@ -1,0 +1,35 @@
+# Python Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project Specific Data & Ignored Extracted Data
+faiss_index/
+*.pkl
+dsa_extracted_data.txt
+dsa_quiz_data.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Other logs & cache
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+pip-log.txt
